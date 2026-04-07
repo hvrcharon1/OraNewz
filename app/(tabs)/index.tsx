@@ -1,48 +1,163 @@
-import { ScrollView, Text, View, TouchableOpacity } from "react-native";
-
+import { FlatList, View, Text, Pressable, RefreshControl, ActivityIndicator } from "react-native";
+import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { ScreenContainer } from "@/components/screen-container";
+import { useColors } from "@/hooks/use-colors";
+import { trpc } from "@/lib/trpc";
+import { useState, useEffect } from "react";
+import { useRouter } from "expo-router";
 
-/**
- * Home Screen - NativeWind Example
- *
- * This template uses NativeWind (Tailwind CSS for React Native).
- * You can use familiar Tailwind classes directly in className props.
- *
- * Key patterns:
- * - Use `className` instead of `style` for most styling
- * - Theme colors: use tokens directly (bg-background, text-foreground, bg-primary, etc.); no dark: prefix needed
- * - Responsive: standard Tailwind breakpoints work on web
- * - Custom colors defined in tailwind.config.js
- */
+
+
+interface NewsArticle {
+  id: number;
+  title: string;
+  description: string | null;
+  source: string;
+  publishedAt: Date | null;
+  imageUrl: string | null;
+  category: string | null;
+}
+
 export default function HomeScreen() {
-  return (
-    <ScreenContainer className="p-6">
-      <ScrollView contentContainerStyle={{ flexGrow: 1 }}>
-        <View className="flex-1 gap-8">
-          {/* Hero Section */}
-          <View className="items-center gap-2">
-            <Text className="text-4xl font-bold text-foreground">Welcome</Text>
-            <Text className="text-base text-muted text-center">
-              Edit app/(tabs)/index.tsx to get started
-            </Text>
-          </View>
+  const colors = useColors();
+  const insets = useSafeAreaInsets();
+  const router = useRouter();
+  const [offset, setOffset] = useState(0);
+  const [articles, setArticles] = useState<NewsArticle[]>([]);
+  const [refreshing, setRefreshing] = useState(false);
 
-          {/* Example Card */}
-          <View className="w-full max-w-sm self-center bg-surface rounded-2xl p-6 shadow-sm border border-border">
-            <Text className="text-lg font-semibold text-foreground mb-2">NativeWind Ready</Text>
-            <Text className="text-sm text-muted leading-relaxed">
-              Use Tailwind CSS classes directly in your React Native components.
-            </Text>
-          </View>
+  // Fetch news feed
+  const { data: feedData, isLoading, refetch } = trpc.news.getFeed.useQuery(
+    { limit: 20, offset }
+  );
 
-          {/* Example Button */}
-          <View className="items-center">
-            <TouchableOpacity className="bg-primary px-6 py-3 rounded-full active:opacity-80">
-              <Text className="text-background font-semibold">Get Started</Text>
-            </TouchableOpacity>
-          </View>
+  // Update articles when feedData changes
+  useEffect(() => {
+    if (feedData) {
+      if (offset === 0) {
+        setArticles(feedData.articles);
+      } else {
+        setArticles((prev) => [...prev, ...feedData.articles]);
+      }
+    }
+  }, [feedData, offset]);
+
+  const handleRefresh = async () => {
+    setRefreshing(true);
+    setOffset(0);
+    await refetch();
+    setRefreshing(false);
+  };
+
+  const handleLoadMore = () => {
+    if (!isLoading && feedData && feedData.count > 0) {
+      setOffset((prev) => prev + 20);
+    }
+  };
+
+  const renderArticleCard = ({ item }: { item: any }) => (
+    <Pressable
+      onPress={() => {
+        // Navigate to news detail screen
+        // For now, just log the action
+        console.log("Article tapped:", item.id);
+      }}
+      style={({ pressed }) => [
+        {
+          backgroundColor: colors.surface,
+          marginHorizontal: 16,
+          marginVertical: 8,
+          borderRadius: 12,
+          padding: 12,
+          opacity: pressed ? 0.7 : 1,
+        },
+      ]}
+    >
+      <View className="gap-2">
+        {item.category && (
+          <Text className="text-xs font-semibold text-primary uppercase">
+            {item.category}
+          </Text>
+        )}
+        <Text className="text-base font-bold text-foreground" numberOfLines={2}>
+          {item.title}
+        </Text>
+        {item.description && (
+          <Text className="text-sm text-muted" numberOfLines={2}>
+            {item.description}
+          </Text>
+        )}
+        <View className="flex-row justify-between items-center mt-2">
+          <Text className="text-xs text-muted">{item.source}</Text>
+          {item.publishedAt && (
+            <Text className="text-xs text-muted">
+              {new Date(item.publishedAt).toLocaleDateString()}
+            </Text>
+          )}
         </View>
-      </ScrollView>
+      </View>
+    </Pressable>
+  );
+
+  const renderHeader = () => (
+    <View className="px-4 py-6 gap-4">
+      <View>
+        <Text className="text-3xl font-bold text-foreground">OraNewz</Text>
+        <Text className="text-sm text-muted">Authentic Oracle Corporation News</Text>
+      </View>
+
+      {/* Category filter chips - placeholder for future implementation */}
+      <View className="flex-row gap-2">
+        <Pressable
+          style={{
+            backgroundColor: colors.primary,
+            paddingHorizontal: 12,
+            paddingVertical: 6,
+            borderRadius: 20,
+          }}
+        >
+          <Text className="text-xs font-semibold text-white">All</Text>
+        </Pressable>
+      </View>
+    </View>
+  );
+
+  const renderEmpty = () => (
+    <View className="flex-1 justify-center items-center py-12">
+      <Text className="text-lg text-muted">No articles available</Text>
+    </View>
+  );
+
+  const renderFooter = () => {
+    if (!isLoading) return null;
+    return (
+      <View className="py-4 items-center">
+        <ActivityIndicator color={colors.primary} />
+      </View>
+    );
+  };
+
+  return (
+    <ScreenContainer containerClassName="bg-background" className="p-0">
+      <FlatList
+        data={articles}
+        keyExtractor={(item) => item.id.toString()}
+        renderItem={renderArticleCard}
+        ListHeaderComponent={renderHeader}
+        ListEmptyComponent={renderEmpty}
+        ListFooterComponent={renderFooter}
+        onEndReached={handleLoadMore}
+        onEndReachedThreshold={0.5}
+        refreshControl={
+          <RefreshControl
+            refreshing={refreshing}
+            onRefresh={handleRefresh}
+            tintColor={colors.primary}
+          />
+        }
+        scrollIndicatorInsets={{ right: 1 }}
+        contentContainerStyle={{ flexGrow: 1 }}
+      />
     </ScreenContainer>
   );
 }

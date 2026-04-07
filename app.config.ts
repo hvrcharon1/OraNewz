@@ -32,7 +32,7 @@ const env = {
   appSlug: "oranewz",
   // S3 URL of the app logo - set this to the URL returned by generate_image when creating custom logo
   // Leave empty to use the default icon from assets/images/icon.png
-  logoUrl: "",
+  logoUrl: "https://d2xsxph8kpxj0f.cloudfront.net/310519663504208921/jDKPn2R96QyhiMvUpnbQV8/icon-6Lf8FkWFPPn8rFgoG8UWeZ.png",
   scheme: schemeFromBundleId,
   iosBundleId: bundleId,
   androidPackage: bundleId,
@@ -42,10 +42,12 @@ const config: ExpoConfig = {
   name: env.appName,
   slug: env.appSlug,
   version: "1.0.0",
+  description: "Authentic Oracle Corporation News & Community",
   orientation: "portrait",
   icon: "./assets/images/icon.png",
   scheme: env.scheme,
   userInterfaceStyle: "automatic",
+  backgroundColor: "#ffffff",
   newArchEnabled: true,
   ios: {
     supportsTablet: true,
