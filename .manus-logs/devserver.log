@@ -1,0 +1,592 @@
+[2026-04-07T20:01:10.723Z] Starting dev server with command: pnpm run dev
+[2026-04-07T20:01:11.696Z] 
+[2026-04-07T20:01:11.696Z] > app-template@1.0.0 dev /home/ubuntu/oranewz
+[2026-04-07T20:01:11.697Z] > concurrently -k "pnpm dev:server" "pnpm dev:metro"
+[2026-04-07T20:01:11.697Z] 
+[2026-04-07T20:01:12.600Z] [0]
+[2026-04-07T20:01:12.601Z] [0] > app-template@1.0.0 dev:server /home/ubuntu/oranewz
+[2026-04-07T20:01:12.602Z] [0] > cross-env NODE_ENV=development tsx watch server/_core/index.ts
+[2026-04-07T20:01:12.602Z] [0]
+[2026-04-07T20:01:12.623Z] [1]
+[2026-04-07T20:01:12.623Z] [1] > app-template@1.0.0 dev:metro /home/ubuntu/oranewz
+[2026-04-07T20:01:12.624Z] [1] > cross-env EXPO_USE_METRO_WORKSPACE_ROOT=1 npx expo start --web --port ${EXPO_PORT:-8081}
+[2026-04-07T20:01:12.624Z] [1]
+[2026-04-07T20:01:13.954Z] [1] Starting project at /home/ubuntu/oranewz
+[2026-04-07T20:01:14.622Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-07T20:01:15.255Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-07T20:01:15.256Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-07T20:01:15.258Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-07T20:01:15.603Z] [1] React Compiler enabled
+[2026-04-07T20:01:15.838Z] [1] Starting Metro Bundler
+[2026-04-07T20:01:15.877Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-07T20:01:16.632Z] [1] The following packages should be updated for best compatibility with the installed expo version:
+[2026-04-07T20:01:16.632Z] [1]   expo@54.0.29 - expected version: ~54.0.33
+[2026-04-07T20:01:16.633Z] [1]   expo-audio@1.1.0 - expected version: ~1.1.1
+[2026-04-07T20:01:16.633Z] [1]   expo-constants@18.0.12 - expected version: ~18.0.13
+[2026-04-07T20:01:16.633Z] [1]   expo-font@14.0.10 - expected version: ~14.0.11
+[2026-04-07T20:01:16.633Z] [1]   expo-linking@8.0.10 - expected version: ~8.0.11
+[2026-04-07T20:01:16.634Z] [1]   expo-notifications@0.32.15 - expected version: ~0.32.16
+[2026-04-07T20:01:16.636Z] [1]   expo-router@6.0.19 - expected version: ~6.0.23
+[2026-04-07T20:01:16.637Z] [1]   expo-splash-screen@31.0.12 - expected version: ~31.0.13
+[2026-04-07T20:01:16.637Z] [1]   expo-video@3.0.15 - expected version: ~3.0.16
+[2026-04-07T20:01:16.637Z] [1] Your project may not work correctly until you install the expected versions of the packages.
+[2026-04-07T20:01:16.641Z] [1] Waiting on http://localhost:8081
+[2026-04-07T20:01:16.642Z] [1] Logs for your project will appear below.
+[2026-04-07T20:01:17.248Z] [0] [OAuth] Initialized with baseURL: https://api.manus.im
+[2026-04-07T20:01:17.481Z] [0] [api] server listening on port 3000
+[2026-04-07T20:01:17.502Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-07T20:01:17.504Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-07T20:01:22.925Z] [1] Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+[2026-04-07T20:01:22.926Z] [1] λ node_modules/expo-router/node/render.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+[2026-04-07T20:01:26.430Z] [1] Web node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓░░░░░░░ 56.3% (19/36)
+[2026-04-07T20:01:26.431Z] [1] λ node_modules/expo-router/node/render.js ▓▓░░░░░░░░░░░░░░ 18.0% (134/316)
+[2026-04-07T20:01:29.947Z] [1] Web node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓░░░░░░░ 56.3% (205/350)
+[2026-04-07T20:01:29.949Z] [1] λ node_modules/expo-router/node/render.js ▓▓▓▓▓▓▓▓▓░░░░░░░ 56.8% (477/646)
+[2026-04-07T20:01:33.454Z] [1] Web node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓░░░░░░░ 56.3% (366/566)
+[2026-04-07T20:01:33.456Z] [1] λ node_modules/expo-router/node/render.js ▓▓▓▓▓▓▓▓▓▓░░░░░░ 66.6% (749/918)
+[2026-04-07T20:01:36.994Z] [1] Web node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓░░░░░░░ 56.3% (594/891)
+[2026-04-07T20:01:36.995Z] [1] λ node_modules/expo-router/node/render.js ▓▓▓▓▓▓▓▓▓▓▓▓▓░░░ 86.4% (1012/1089)
+[2026-04-07T20:01:40.514Z] [1] Web node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓░░░░ 80.7% (1027/1143)
+[2026-04-07T20:01:40.543Z] [1] λ node_modules/expo-router/node/render.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░ 89.9% (1117/1182)
+[2026-04-07T20:01:43.695Z] [1] λ Bundled 20774ms node_modules/expo-router/node/render.js (1317 modules)
+[2026-04-07T20:01:44.061Z] [1] Web node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 98.2% (1344/1356)
+[2026-04-07T20:01:47.278Z] [1] λ  LOG  { colorScheme: 'light', setColorScheme: [Function (anonymous)] } {
+[2026-04-07T20:01:47.289Z] [1]   '--color-primary': '#0a7ea4',
+[2026-04-07T20:01:47.290Z] [1]   '--color-background': '#ffffff',
+[2026-04-07T20:01:47.291Z] [1]   '--color-surface': '#f5f5f5',
+[2026-04-07T20:01:47.291Z] [1]   '--color-foreground': '#11181C',
+[2026-04-07T20:01:47.292Z] [1]   '--color-muted': '#687076',
+[2026-04-07T20:01:47.292Z] [1]   '--color-border': '#E5E7EB',
+[2026-04-07T20:01:47.293Z] [1]   '--color-success': '#22C55E',
+[2026-04-07T20:01:47.293Z] [1]   '--color-warning': '#F59E0B',
+[2026-04-07T20:01:47.294Z] [1]   '--color-error': '#EF4444'
+[2026-04-07T20:01:47.294Z] [1] }
+[2026-04-07T20:01:47.325Z] [1] λ  WARN  props.pointerEvents is deprecated. Use style.pointerEvents
+[2026-04-07T20:01:47.340Z] [1] Web node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99.0% (1356/1363)
+[2026-04-07T20:01:47.578Z] [1] Web Bundled 24655ms node_modules/expo-router/entry.js (1364 modules)
+[2026-04-07T20:01:50.844Z] [1] Web node_modules/expo-router/entry.js ▓▓▓░░░░░░░░░░░░░ 22.6% ( 72/185)
+[2026-04-07T20:01:54.340Z] [1] Web node_modules/expo-router/entry.js ▓▓▓▓▓▓▓░░░░░░░░░ 49.8% (582/840)
+[2026-04-07T20:01:57.873Z] [1] Web node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓░░ 87.9% (1105/1204)
+[2026-04-07T20:01:59.723Z] [1] Web Bundled 11370ms node_modules/expo-router/entry.js (1366 modules)
+[2026-04-07T20:02:00.490Z] [1]  LOG  [web] Logs will appear in the browser console
+[2026-04-07T20:04:25.971Z] [0] 4:04:25 PM [tsx] change in ./drizzle/schema.ts Restarting...
+[2026-04-07T20:04:30.016Z] [0] c[OAuth] Initialized with baseURL: https://api.manus.im
+[2026-04-07T20:04:30.179Z] [0] [api] server listening on port 3000
+[2026-04-07T20:05:14.074Z] [0] 4:05:14 PM [tsx] change in ./server/db.ts Restarting...
+[2026-04-07T20:05:17.587Z] [0] c[OAuth] Initialized with baseURL: https://api.manus.im
+[2026-04-07T20:05:17.705Z] [0] [api] server listening on port 3000
+[2026-04-07T20:05:25.723Z] [0] 4:05:25 PM [tsx] change in ./server/db.ts Restarting...
+[2026-04-07T20:05:29.460Z] [0] c[OAuth] Initialized with baseURL: https://api.manus.im
+[2026-04-07T20:05:29.589Z] [0] [api] server listening on port 3000
+[2026-04-07T20:06:12.147Z] [0] 4:06:12 PM [tsx] change in ./server/routers.ts Restarting...
+[2026-04-07T20:06:15.673Z] [0] c[OAuth] Initialized with baseURL: https://api.manus.im
+[2026-04-07T20:06:15.925Z] [0] [api] server listening on port 3000
+[2026-04-07T20:06:28.058Z] [0] 4:06:28 PM [tsx] change in ./server/routers.ts Restarting...
+[2026-04-07T20:06:31.728Z] [0] c[OAuth] Initialized with baseURL: https://api.manus.im
+[2026-04-07T20:06:31.976Z] [0] [api] server listening on port 3000
+[2026-04-07T20:06:40.514Z] [0] 4:06:40 PM [tsx] change in ./server/routers.ts Restarting...
+[2026-04-07T20:06:44.084Z] [0] c[OAuth] Initialized with baseURL: https://api.manus.im
+[2026-04-07T20:06:44.313Z] [0] [api] server listening on port 3000
+[2026-04-07T20:06:48.208Z] [0] 4:06:48 PM [tsx] change in ./server/routers.ts Restarting...
+[2026-04-07T20:06:51.637Z] [0] c[OAuth] Initialized with baseURL: https://api.manus.im
+[2026-04-07T20:06:51.839Z] [0] [api] server listening on port 3000
+[2026-04-07T20:07:16.413Z] [0] [Auth] Missing session cookie
+[2026-04-07T20:07:24.278Z] [0] [Auth] Missing session cookie
+[2026-04-07T20:07:47.757Z] [0] [Auth] Missing session cookie
+[2026-04-07T20:07:48.329Z] [0] [Auth] Missing session cookie
+[2026-04-07T20:08:02.424Z] [0] [Auth] Missing session cookie
+[2026-04-07T20:08:19.000Z] [1]  ERROR  SyntaxError: /home/ubuntu/oranewz/app/(tabs)/profile.tsx: Expecting Unicode escape sequence \uXXXX. (14:26)
+[2026-04-07T20:08:19.001Z] [1]
+[2026-04-07T20:08:19.002Z] [1]   12 | import { useAuth } from "@/hooks/use-auth";
+[2026-04-07T20:08:19.002Z] [1]   13 | import { useColorScheme } from "@/hooks/use-color-scheme";
+[2026-04-07T20:08:19.003Z] [1] > 14 | import { useState } from \"react\";
+[2026-04-07T20:08:19.004Z] [1]      |                           ^
+[2026-04-07T20:08:19.004Z] [1]   15 |
+[2026-04-07T20:08:19.005Z] [1]   16 | export default function ProfileScreen() {
+[2026-04-07T20:08:19.005Z] [1]   17 |   const colors = useColors();
+[2026-04-07T20:08:19.006Z] [1]     at constructor (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:367:19)
+[2026-04-07T20:08:19.006Z] [1]     at TypeScriptParserMixin.raise (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:6624:19)
+[2026-04-07T20:08:19.007Z] [1]     at TypeScriptParserMixin.readWord1 (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:6584:16)
+[2026-04-07T20:08:19.007Z] [1]     at TypeScriptParserMixin.readWord (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:6604:23)
+[2026-04-07T20:08:19.008Z] [1]     at TypeScriptParserMixin.getTokenFromCode (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:6323:14)
+[2026-04-07T20:08:19.008Z] [1]     at TypeScriptParserMixin.getTokenFromCode (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:4826:11)
+[2026-04-07T20:08:19.009Z] [1]     at TypeScriptParserMixin.getTokenFromCode (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:10042:11)
+[2026-04-07T20:08:19.010Z] [1]     at TypeScriptParserMixin.nextToken (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:5807:10)
+[2026-04-07T20:08:19.011Z] [1]     at TypeScriptParserMixin.next (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:5717:10)
+[2026-04-07T20:08:19.011Z] [1]     at TypeScriptParserMixin.eatContextual (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:6893:12)
+[2026-04-07T20:08:19.012Z] [1]     at TypeScriptParserMixin.expectContextual (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:6899:15)
+[2026-04-07T20:08:19.012Z] [1]     at TypeScriptParserMixin.parseImportSpecifiersAndAfter (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:14319:10)
+[2026-04-07T20:08:19.013Z] [1]     at TypeScriptParserMixin.parseImport (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:14311:17)
+[2026-04-07T20:08:19.013Z] [1]     at TypeScriptParserMixin.parseImport (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:9412:26)
+[2026-04-07T20:08:19.014Z] [1]     at TypeScriptParserMixin.parseStatementContent (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:12952:27)
+[2026-04-07T20:08:19.014Z] [1]     at TypeScriptParserMixin.parseStatementContent (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:9569:18)
+[2026-04-07T20:08:19.015Z] [1]     at TypeScriptParserMixin.parseStatementLike (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:12843:17)
+[2026-04-07T20:08:19.015Z] [1]     at TypeScriptParserMixin.parseModuleItem (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:12820:17)
+[2026-04-07T20:08:19.016Z] [1]     at TypeScriptParserMixin.parseBlockOrModuleBlockBody (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:13392:36)
+[2026-04-07T20:08:19.016Z] [1]     at TypeScriptParserMixin.parseBlockBody (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:13385:10)
+[2026-04-07T20:08:19.017Z] [1]     at TypeScriptParserMixin.parseProgram (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:12698:10)
+[2026-04-07T20:08:19.017Z] [1]     at TypeScriptParserMixin.parseTopLevel (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:12688:25)
+[2026-04-07T20:08:19.018Z] [1]     at TypeScriptParserMixin.parse (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:14568:25)
+[2026-04-07T20:08:19.018Z] [1]     at TypeScriptParserMixin.parse (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:10183:18)
+[2026-04-07T20:08:19.019Z] [1]     at parse (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:14581:26)
+[2026-04-07T20:08:19.019Z] [1]     at parser (/home/ubuntu/oranewz/node_modules/@babel/core/lib/parser/index.js:41:34)
+[2026-04-07T20:08:19.019Z] [1]     at parser.next (<anonymous>)
+[2026-04-07T20:08:19.020Z] [1]     at normalizeFile (/home/ubuntu/oranewz/node_modules/@babel/core/lib/transformation/normalize-file.js:64:37)
+[2026-04-07T20:08:19.020Z] [1]     at normalizeFile.next (<anonymous>)
+[2026-04-07T20:08:19.021Z] [1]     at run (/home/ubuntu/oranewz/node_modules/@babel/core/lib/transformation/index.js:22:50)
+[2026-04-07T20:08:19.021Z] [1]     at run.next (<anonymous>)
+[2026-04-07T20:08:19.021Z] [1]     at transform (/home/ubuntu/oranewz/node_modules/@babel/core/lib/transform.js:22:33)
+[2026-04-07T20:08:19.022Z] [1]     at transform.next (<anonymous>)
+[2026-04-07T20:08:19.022Z] [1]     at evaluateSync (/home/ubuntu/oranewz/node_modules/gensync/index.js:251:28)
+[2026-04-07T20:08:19.023Z] [1]     at sync (/home/ubuntu/oranewz/node_modules/gensync/index.js:89:14)
+[2026-04-07T20:08:19.023Z] [1]     at stopHiding - secret - don't use this - v1 (/home/ubuntu/oranewz/node_modules/@babel/core/lib/errors/rewrite-stack-trace.js:47:12)
+[2026-04-07T20:08:19.023Z] [1]     at Object.transformSync (/home/ubuntu/oranewz/node_modules/@babel/core/lib/transform.js:42:76)
+[2026-04-07T20:08:19.024Z] [1]     at parseWithBabel (/home/ubuntu/oranewz/node_modules/@expo/metro-config/build/transformSync.js:75:18)
+[2026-04-07T20:08:19.024Z] [1]     at transformSync (/home/ubuntu/oranewz/node_modules/@expo/metro-config/build/transformSync.js:54:16)
+[2026-04-07T20:08:19.025Z] [1]     at Object.transform (/home/ubuntu/oranewz/node_modules/@expo/metro-config/build/babel-transformer.js:127:58)
+[2026-04-07T20:08:19.025Z] [1]     at transformJSWithBabel (/home/ubuntu/oranewz/node_modules/@expo/metro-config/build/transform-worker/metro-transform-worker.js:468:47)
+[2026-04-07T20:08:19.025Z] [1]     at Object.transform (/home/ubuntu/oranewz/node_modules/@expo/metro-config/build/transform-worker/metro-transform-worker.js:583:12)
+[2026-04-07T20:08:19.026Z] [1]     at transform (/home/ubuntu/oranewz/node_modules/@expo/metro-config/build/transform-worker/transform-worker.js:178:19)
+[2026-04-07T20:08:19.026Z] [1]     at Object.transform (/home/ubuntu/oranewz/node_modules/react-native-css-interop/dist/metro/transformer.js:15:16)
+[2026-04-07T20:08:19.027Z] [1]     at Object.transform (/home/ubuntu/oranewz/node_modules/@expo/metro-config/build/transform-worker/supervising-transform-worker.js:94:25)
+[2026-04-07T20:08:19.027Z] [1]     at transformFile (/home/ubuntu/oranewz/node_modules/metro/src/DeltaBundler/Worker.flow.js:67:36)
+[2026-04-07T20:08:19.028Z] [1]     at Object.transform (/home/ubuntu/oranewz/node_modules/metro/src/DeltaBundler/Worker.flow.js:42:10)
+[2026-04-07T20:08:19.028Z] [1]     at execFunction (/home/ubuntu/oranewz/node_modules/jest-worker/build/workers/processChild.js:149:17)
+[2026-04-07T20:08:19.029Z] [1]     at execHelper (/home/ubuntu/oranewz/node_modules/jest-worker/build/workers/processChild.js:137:5)
+[2026-04-07T20:08:19.029Z] [1]     at execMethod (/home/ubuntu/oranewz/node_modules/jest-worker/build/workers/processChild.js:140:5)
+[2026-04-07T20:08:39.505Z] [1]  ERROR  SyntaxError: /home/ubuntu/oranewz/app/(tabs)/profile.tsx: Expecting Unicode escape sequence \uXXXX. (13:92)
+[2026-04-07T20:08:39.507Z] [1]
+[2026-04-07T20:08:39.507Z] [1]   11 | import { useColors } from "@/hooks/use-colors";
+[2026-04-07T20:08:39.508Z] [1]   12 | import { useAuth } from "@/hooks/use-auth";
+[2026-04-07T20:08:39.508Z] [1] > 13 | import { useColorScheme } from "@/hooks/use-color-scheme";import { useState } from "react";\";
+[2026-04-07T20:08:39.509Z] [1]      |                                                                                             ^
+[2026-04-07T20:08:39.509Z] [1]   14 |
+[2026-04-07T20:08:39.509Z] [1]   15 | export default function ProfileScreen() {
+[2026-04-07T20:08:39.510Z] [1]   16 |   const colors = useColors();
+[2026-04-07T20:08:39.510Z] [1]     at constructor (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:367:19)
+[2026-04-07T20:08:39.511Z] [1]     at TypeScriptParserMixin.raise (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:6624:19)
+[2026-04-07T20:08:39.511Z] [1]     at TypeScriptParserMixin.readWord1 (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:6584:16)
+[2026-04-07T20:08:39.512Z] [1]     at TypeScriptParserMixin.readWord (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:6604:23)
+[2026-04-07T20:08:39.512Z] [1]     at TypeScriptParserMixin.getTokenFromCode (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:6323:14)
+[2026-04-07T20:08:39.513Z] [1]     at TypeScriptParserMixin.getTokenFromCode (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:4826:11)
+[2026-04-07T20:08:39.513Z] [1]     at TypeScriptParserMixin.getTokenFromCode (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:10042:11)
+[2026-04-07T20:08:39.514Z] [1]     at TypeScriptParserMixin.nextToken (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:5807:10)
+[2026-04-07T20:08:39.514Z] [1]     at TypeScriptParserMixin.next (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:5717:10)
+[2026-04-07T20:08:39.515Z] [1]     at TypeScriptParserMixin.eat (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:5721:12)
+[2026-04-07T20:08:39.515Z] [1]     at TypeScriptParserMixin.isLineTerminator (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:6916:17)
+[2026-04-07T20:08:39.515Z] [1]     at TypeScriptParserMixin.semicolon (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:6919:25)
+[2026-04-07T20:08:39.516Z] [1]     at TypeScriptParserMixin.parseImportSourceAndAttributes (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:14329:10)
+[2026-04-07T20:08:39.516Z] [1]     at TypeScriptParserMixin.parseImportSpecifiersAndAfter (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:14320:17)
+[2026-04-07T20:08:39.517Z] [1]     at TypeScriptParserMixin.parseImport (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:14311:17)
+[2026-04-07T20:08:39.517Z] [1]     at TypeScriptParserMixin.parseImport (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:9412:26)
+[2026-04-07T20:08:39.518Z] [1]     at TypeScriptParserMixin.parseStatementContent (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:12952:27)
+[2026-04-07T20:08:39.518Z] [1]     at TypeScriptParserMixin.parseStatementContent (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:9569:18)
+[2026-04-07T20:08:39.519Z] [1]     at TypeScriptParserMixin.parseStatementLike (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:12843:17)
+[2026-04-07T20:08:39.519Z] [1]     at TypeScriptParserMixin.parseModuleItem (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:12820:17)
+[2026-04-07T20:08:39.520Z] [1]     at TypeScriptParserMixin.parseBlockOrModuleBlockBody (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:13392:36)
+[2026-04-07T20:08:39.520Z] [1]     at TypeScriptParserMixin.parseBlockBody (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:13385:10)
+[2026-04-07T20:08:39.521Z] [1]     at TypeScriptParserMixin.parseProgram (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:12698:10)
+[2026-04-07T20:08:39.521Z] [1]     at TypeScriptParserMixin.parseTopLevel (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:12688:25)
+[2026-04-07T20:08:39.521Z] [1]     at TypeScriptParserMixin.parse (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:14568:25)
+[2026-04-07T20:08:39.522Z] [1]     at TypeScriptParserMixin.parse (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:10183:18)
+[2026-04-07T20:08:39.523Z] [1]     at parse (/home/ubuntu/oranewz/node_modules/@babel/parser/lib/index.js:14581:26)
+[2026-04-07T20:08:39.523Z] [1]     at parser (/home/ubuntu/oranewz/node_modules/@babel/core/lib/parser/index.js:41:34)
+[2026-04-07T20:08:39.524Z] [1]     at parser.next (<anonymous>)
+[2026-04-07T20:08:39.524Z] [1]     at normalizeFile (/home/ubuntu/oranewz/node_modules/@babel/core/lib/transformation/normalize-file.js:64:37)
+[2026-04-07T20:08:39.525Z] [1]     at normalizeFile.next (<anonymous>)
+[2026-04-07T20:08:39.526Z] [1]     at run (/home/ubuntu/oranewz/node_modules/@babel/core/lib/transformation/index.js:22:50)
+[2026-04-07T20:08:39.526Z] [1]     at run.next (<anonymous>)
+[2026-04-07T20:08:39.527Z] [1]     at transform (/home/ubuntu/oranewz/node_modules/@babel/core/lib/transform.js:22:33)
+[2026-04-07T20:08:39.527Z] [1]     at transform.next (<anonymous>)
+[2026-04-07T20:08:39.527Z] [1]     at evaluateSync (/home/ubuntu/oranewz/node_modules/gensync/index.js:251:28)
+[2026-04-07T20:08:39.528Z] [1]     at sync (/home/ubuntu/oranewz/node_modules/gensync/index.js:89:14)
+[2026-04-07T20:08:39.528Z] [1]     at stopHiding - secret - don't use this - v1 (/home/ubuntu/oranewz/node_modules/@babel/core/lib/errors/rewrite-stack-trace.js:47:12)
+[2026-04-07T20:08:39.528Z] [1]     at Object.transformSync (/home/ubuntu/oranewz/node_modules/@babel/core/lib/transform.js:42:76)
+[2026-04-07T20:08:39.529Z] [1]     at parseWithBabel (/home/ubuntu/oranewz/node_modules/@expo/metro-config/build/transformSync.js:75:18)
+[2026-04-07T20:08:39.529Z] [1]     at transformSync (/home/ubuntu/oranewz/node_modules/@expo/metro-config/build/transformSync.js:54:16)
+[2026-04-07T20:08:39.530Z] [1]     at Object.transform (/home/ubuntu/oranewz/node_modules/@expo/metro-config/build/babel-transformer.js:127:58)
+[2026-04-07T20:08:39.530Z] [1]     at transformJSWithBabel (/home/ubuntu/oranewz/node_modules/@expo/metro-config/build/transform-worker/metro-transform-worker.js:468:47)
+[2026-04-07T20:08:39.531Z] [1]     at Object.transform (/home/ubuntu/oranewz/node_modules/@expo/metro-config/build/transform-worker/metro-transform-worker.js:583:12)
+[2026-04-07T20:08:39.531Z] [1]     at transform (/home/ubuntu/oranewz/node_modules/@expo/metro-config/build/transform-worker/transform-worker.js:178:19)
+[2026-04-07T20:08:39.531Z] [1]     at Object.transform (/home/ubuntu/oranewz/node_modules/react-native-css-interop/dist/metro/transformer.js:15:16)
+[2026-04-07T20:08:39.532Z] [1]     at Object.transform (/home/ubuntu/oranewz/node_modules/@expo/metro-config/build/transform-worker/supervising-transform-worker.js:94:25)
+[2026-04-07T20:08:39.532Z] [1]     at transformFile (/home/ubuntu/oranewz/node_modules/metro/src/DeltaBundler/Worker.flow.js:67:36)
+[2026-04-07T20:08:39.532Z] [1]     at Object.transform (/home/ubuntu/oranewz/node_modules/metro/src/DeltaBundler/Worker.flow.js:42:10)
+[2026-04-07T20:08:39.533Z] [1]     at execFunction (/home/ubuntu/oranewz/node_modules/jest-worker/build/workers/processChild.js:149:17)
+[2026-04-07T20:08:56.334Z] [0] [Auth] Missing session cookie
+[2026-04-07T20:11:12.161Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-07T20:11:12.163Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-07T20:11:12.166Z] [1] Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+[2026-04-07T20:11:12.943Z] [1] λ Bundled 777ms node_modules/expo-router/node/render.js (1 module)
+[2026-04-07T20:11:13.819Z] [1] λ  LOG  { colorScheme: 'light', setColorScheme: [Function (anonymous)] } {
+[2026-04-07T20:11:13.820Z] [1]   '--color-primary': '#F80000',
+[2026-04-07T20:11:13.820Z] [1]   '--color-background': '#ffffff',
+[2026-04-07T20:11:13.820Z] [1]   '--color-surface': '#F5F5F5',
+[2026-04-07T20:11:13.821Z] [1]   '--color-foreground': '#1C1C1C',
+[2026-04-07T20:11:13.821Z] [1]   '--color-muted': '#666666',
+[2026-04-07T20:11:13.822Z] [1]   '--color-border': '#E0E0E0',
+[2026-04-07T20:11:13.822Z] [1]   '--color-success': '#4CAF50',
+[2026-04-07T20:11:13.822Z] [1]   '--color-warning': '#FF9800',
+[2026-04-07T20:11:13.823Z] [1]   '--color-error': '#F44336'
+[2026-04-07T20:11:13.823Z] [1] }
+[2026-04-07T20:11:13.868Z] [1] λ  WARN  props.pointerEvents is deprecated. Use style.pointerEvents
+[2026-04-07T20:11:13.887Z] [1] Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+[2026-04-07T20:11:13.889Z] [1] Web Bundled 1723ms node_modules/expo-router/entry.js (1 module)
+[2026-04-07T20:11:14.018Z] [1] Web Bundled 65ms node_modules/expo-router/entry.js (1 module)
+[2026-04-07T20:11:14.588Z] [1]  LOG  [web] Logs will appear in the browser console
+[2026-04-07T20:11:14.973Z] [0] [Auth] Missing session cookie
+[2026-04-07T20:13:10.324Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-07T20:13:10.326Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-07T20:13:10.331Z] [1] Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+[2026-04-07T20:13:10.543Z] [1] λ Bundled 70ms node_modules/expo-router/node/render.js (1 module)
+[2026-04-07T20:13:10.760Z] [1] λ  LOG  { colorScheme: 'light', setColorScheme: [Function (anonymous)] } {
+[2026-04-07T20:13:10.761Z] [1]   '--color-primary': '#F80000',
+[2026-04-07T20:13:10.761Z] [1]   '--color-background': '#ffffff',
+[2026-04-07T20:13:10.761Z] [1]   '--color-surface': '#F5F5F5',
+[2026-04-07T20:13:10.762Z] [1]   '--color-foreground': '#1C1C1C',
+[2026-04-07T20:13:10.762Z] [1]   '--color-muted': '#666666',
+[2026-04-07T20:13:10.762Z] [1]   '--color-border': '#E0E0E0',
+[2026-04-07T20:13:10.763Z] [1]   '--color-success': '#4CAF50',
+[2026-04-07T20:13:10.763Z] [1]   '--color-warning': '#FF9800',
+[2026-04-07T20:13:10.763Z] [1]   '--color-error': '#F44336'
+[2026-04-07T20:13:10.764Z] [1] }
+[2026-04-07T20:13:10.788Z] [1] λ  WARN  props.pointerEvents is deprecated. Use style.pointerEvents
+[2026-04-07T20:13:10.801Z] [1] Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+[2026-04-07T20:13:10.829Z] [1] Web Bundled 498ms node_modules/expo-router/entry.js (1 module)
+[2026-04-07T20:13:11.062Z] [1] Web Bundled 88ms node_modules/expo-router/entry.js (1 module)
+[2026-04-07T20:13:12.003Z] [0] [Auth] Missing session cookie
+[2026-04-07T20:13:12.101Z] [1]  LOG  [web] Logs will appear in the browser console
+[2026-04-07T20:13:14.744Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-07T20:13:14.745Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-07T20:13:14.946Z] [1] λ Bundled 57ms node_modules/expo-router/node/render.js (1 module)
+[2026-04-07T20:13:15.165Z] [1] λ  LOG  { colorScheme: 'light', setColorScheme: [Function (anonymous)] } {
+[2026-04-07T20:13:15.166Z] [1]   '--color-primary': '#F80000',
+[2026-04-07T20:13:15.167Z] [1]   '--color-background': '#ffffff',
+[2026-04-07T20:13:15.167Z] [1]   '--color-surface': '#F5F5F5',
+[2026-04-07T20:13:15.168Z] [1]   '--color-foreground': '#1C1C1C',
+[2026-04-07T20:13:15.168Z] [1]   '--color-muted': '#666666',
+[2026-04-07T20:13:15.169Z] [1]   '--color-border': '#E0E0E0',
+[2026-04-07T20:13:15.169Z] [1]   '--color-success': '#4CAF50',
+[2026-04-07T20:13:15.169Z] [1]   '--color-warning': '#FF9800',
+[2026-04-07T20:13:15.169Z] [1]   '--color-error': '#F44336'
+[2026-04-07T20:13:15.170Z] [1] }
+[2026-04-07T20:13:15.194Z] [1] λ  WARN  props.pointerEvents is deprecated. Use style.pointerEvents
+[2026-04-07T20:13:15.210Z] [1] Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+[2026-04-07T20:13:15.227Z] [1] Web Bundled 479ms node_modules/expo-router/entry.js (1 module)
+[2026-04-07T20:35:14.281Z] Dev server process group stopped
+[2026-04-07T20:35:14.287Z] ELIFECYCLE  Command failed.
+[2026-04-07T20:35:14.303Z] [0] 4:35:14 PM [tsx] Previous process hasn't exited yet. Force killing...
+[2026-04-07T20:35:14.349Z] [0]  ELIFECYCLE  Command failed.
+[2026-04-07T20:35:14.350Z] [1]  ELIFECYCLE  Command failed.
+[2026-04-07T20:35:14.351Z] [0] pnpm dev:server exited with code SIGTERM
+[2026-04-07T20:35:14.351Z] --> Sending SIGTERM to other processes..
+[2026-04-07T20:35:14.355Z] [1] pnpm dev:metro exited with code SIGTERM
+[2026-04-07T20:35:14.359Z] Dev server exited with code -15
+[2026-04-07T20:35:17.343Z] Starting dev server with command: pnpm run dev
+[2026-04-07T20:35:18.256Z] 
+[2026-04-07T20:35:18.257Z] > app-template@1.0.0 dev /home/ubuntu/oranewz
+[2026-04-07T20:35:18.258Z] > concurrently -k "pnpm dev:server" "pnpm dev:metro"
+[2026-04-07T20:35:18.258Z] 
+[2026-04-07T20:35:19.380Z] [0]
+[2026-04-07T20:35:19.381Z] [0] > app-template@1.0.0 dev:server /home/ubuntu/oranewz
+[2026-04-07T20:35:19.382Z] [0] > cross-env NODE_ENV=development tsx watch server/_core/index.ts
+[2026-04-07T20:35:19.382Z] [0]
+[2026-04-07T20:35:19.394Z] [1]
+[2026-04-07T20:35:19.395Z] [1] > app-template@1.0.0 dev:metro /home/ubuntu/oranewz
+[2026-04-07T20:35:19.396Z] [1] > cross-env EXPO_USE_METRO_WORKSPACE_ROOT=1 npx expo start --web --port ${EXPO_PORT:-8081}
+[2026-04-07T20:35:19.396Z] [1]
+[2026-04-07T20:35:20.745Z] [1] Starting project at /home/ubuntu/oranewz
+[2026-04-07T20:35:21.552Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-07T20:35:22.449Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-07T20:35:22.450Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-07T20:35:22.450Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-07T20:35:22.760Z] [1] React Compiler enabled
+[2026-04-07T20:35:22.926Z] [0] [OAuth] Initialized with baseURL: https://api.manus.im
+[2026-04-07T20:35:23.045Z] [0] [api] server listening on port 3000
+[2026-04-07T20:35:23.104Z] [1] Starting Metro Bundler
+[2026-04-07T20:35:23.140Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-07T20:35:29.904Z] [1] The following packages should be updated for best compatibility with the installed expo version:
+[2026-04-07T20:35:29.905Z] [1]   expo@54.0.29 - expected version: ~54.0.33
+[2026-04-07T20:35:29.905Z] [1]   expo-audio@1.1.0 - expected version: ~1.1.1
+[2026-04-07T20:35:29.905Z] [1]   expo-constants@18.0.12 - expected version: ~18.0.13
+[2026-04-07T20:35:29.906Z] [1]   expo-font@14.0.10 - expected version: ~14.0.11
+[2026-04-07T20:35:29.906Z] [1]   expo-linking@8.0.10 - expected version: ~8.0.11
+[2026-04-07T20:35:29.906Z] [1]   expo-notifications@0.32.15 - expected version: ~0.32.16
+[2026-04-07T20:35:29.907Z] [1]   expo-router@6.0.19 - expected version: ~6.0.23
+[2026-04-07T20:35:29.907Z] [1]   expo-splash-screen@31.0.12 - expected version: ~31.0.13
+[2026-04-07T20:35:29.907Z] [1]   expo-video@3.0.15 - expected version: ~3.0.16
+[2026-04-07T20:35:29.908Z] [1] Your project may not work correctly until you install the expected versions of the packages.
+[2026-04-07T20:35:29.920Z] [1] Waiting on http://localhost:8081
+[2026-04-07T20:35:29.923Z] [1] Logs for your project will appear below.
+[2026-04-07T20:35:30.265Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-07T20:35:30.268Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-07T20:35:33.361Z] [1] λ Bundled 3078ms node_modules/expo-router/node/render.js (1320 modules)
+[2026-04-07T20:35:33.447Z] [1] Web node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 95.1% (1293/1326)
+[2026-04-07T20:35:33.448Z] [1] λ node_modules/expo-router/node/render.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 99.9% (1320/1320)
+[2026-04-07T20:35:35.359Z] [1] λ  LOG  { colorScheme: 'light', setColorScheme: [Function (anonymous)] } {
+[2026-04-07T20:35:35.360Z] [1]   '--color-primary': '#F80000',
+[2026-04-07T20:35:35.361Z] [1]   '--color-background': '#ffffff',
+[2026-04-07T20:35:35.361Z] [1]   '--color-surface': '#F5F5F5',
+[2026-04-07T20:35:35.361Z] [1]   '--color-foreground': '#1C1C1C',
+[2026-04-07T20:35:35.362Z] [1]   '--color-muted': '#666666',
+[2026-04-07T20:35:35.362Z] [1]   '--color-border': '#E0E0E0',
+[2026-04-07T20:35:35.362Z] [1]   '--color-success': '#4CAF50',
+[2026-04-07T20:35:35.363Z] [1]   '--color-warning': '#FF9800',
+[2026-04-07T20:35:35.363Z] [1]   '--color-error': '#F44336'
+[2026-04-07T20:35:35.363Z] [1] }
+[2026-04-07T20:35:35.408Z] [1] λ  WARN  props.pointerEvents is deprecated. Use style.pointerEvents
+[2026-04-07T20:35:35.425Z] [1] Web node_modules/expo-router/entry.js ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓░ 95.1% (1293/1326)
+[2026-04-07T20:35:35.440Z] [1] Web Bundled 5159ms node_modules/expo-router/entry.js (1326 modules)
+[2026-04-07T20:35:37.170Z] [1] Web Bundled 1680ms node_modules/expo-router/entry.js (1360 modules)
+[2026-04-07T20:35:37.611Z] [1]  LOG  [web] Logs will appear in the browser console
+[2026-04-07T20:35:37.873Z] [0] [Auth] Missing session cookie
+[2026-04-08T09:14:22.015Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-08T09:14:22.511Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-08T09:14:22.513Z] [1] Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+[2026-04-08T09:14:22.513Z] [1] λ Bundled 55ms node_modules/expo-router/node/render.js (1 module)
+[2026-04-08T09:14:22.514Z] [1] λ  LOG  { colorScheme: 'light', setColorScheme: [Function (anonymous)] } {
+[2026-04-08T09:14:22.514Z] [1]   '--color-primary': '#F80000',
+[2026-04-08T09:14:22.514Z] [1]   '--color-background': '#ffffff',
+[2026-04-08T09:14:22.514Z] [1]   '--color-surface': '#F5F5F5',
+[2026-04-08T09:14:22.515Z] [1]   '--color-foreground': '#1C1C1C',
+[2026-04-08T09:14:22.516Z] [1]   '--color-muted': '#666666',
+[2026-04-08T09:14:22.523Z] [1]   '--color-border': '#E0E0E0',
+[2026-04-08T09:14:22.675Z] [1]   '--color-success': '#4CAF50',
+[2026-04-08T09:14:22.676Z] [1]   '--color-warning': '#FF9800',
+[2026-04-08T09:14:22.676Z] [1]   '--color-error': '#F44336'
+[2026-04-08T09:14:22.677Z] [1] }
+[2026-04-08T09:14:22.677Z] [1] λ  WARN  props.pointerEvents is deprecated. Use style.pointerEvents
+[2026-04-08T09:14:22.677Z] [1] Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+[2026-04-08T09:14:22.678Z] [1] Web Bundled 456ms node_modules/expo-router/entry.js (1 module)
+[2026-04-08T09:14:23.176Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-08T09:14:23.290Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-08T09:14:23.348Z] [1] λ Bundled 62ms node_modules/expo-router/node/render.js (1 module)
+[2026-04-08T09:14:23.517Z] [1] λ  LOG  { colorScheme: 'light', setColorScheme: [Function (anonymous)] } {
+[2026-04-08T09:14:23.531Z] [1]   '--color-primary': '#F80000',
+[2026-04-08T09:14:23.534Z] [1]   '--color-background': '#ffffff',
+[2026-04-08T09:14:23.536Z] [1]   '--color-surface': '#F5F5F5',
+[2026-04-08T09:14:23.537Z] [1]   '--color-foreground': '#1C1C1C',
+[2026-04-08T09:14:23.537Z] [1]   '--color-muted': '#666666',
+[2026-04-08T09:14:23.538Z] [1]   '--color-border': '#E0E0E0',
+[2026-04-08T09:14:23.538Z] [1]   '--color-success': '#4CAF50',
+[2026-04-08T09:14:23.538Z] [1]   '--color-warning': '#FF9800',
+[2026-04-08T09:14:23.539Z] [1]   '--color-error': '#F44336'
+[2026-04-08T09:14:23.539Z] [1] }
+[2026-04-08T09:14:23.539Z] [1] λ  WARN  props.pointerEvents is deprecated. Use style.pointerEvents
+[2026-04-08T09:14:23.551Z] [1] Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+[2026-04-08T09:14:23.567Z] [1] Web Bundled 433ms node_modules/expo-router/entry.js (1 module)
+[2026-04-08T09:14:23.869Z] [1] Web Bundled 132ms node_modules/expo-router/entry.js (1 module)
+[2026-04-08T09:14:24.912Z] [0] [Auth] Missing session cookie
+[2026-04-08T09:14:24.924Z] [1]  LOG  [web] Logs will appear in the browser console
+[2026-04-08T17:50:10.588Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-08T17:50:10.640Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-08T17:50:10.641Z] [1] Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+[2026-04-08T17:50:10.791Z] [1] λ Bundled 45ms node_modules/expo-router/node/render.js (1 module)
+[2026-04-08T17:50:11.011Z] [1] λ  LOG  { colorScheme: 'light', setColorScheme: [Function (anonymous)] } {
+[2026-04-08T17:50:11.012Z] [1]   '--color-primary': '#F80000',
+[2026-04-08T17:50:11.012Z] [1]   '--color-background': '#ffffff',
+[2026-04-08T17:50:11.013Z] [1]   '--color-surface': '#F5F5F5',
+[2026-04-08T17:50:11.013Z] [1]   '--color-foreground': '#1C1C1C',
+[2026-04-08T17:50:11.013Z] [1]   '--color-muted': '#666666',
+[2026-04-08T17:50:11.014Z] [1]   '--color-border': '#E0E0E0',
+[2026-04-08T17:50:11.014Z] [1]   '--color-success': '#4CAF50',
+[2026-04-08T17:50:11.014Z] [1]   '--color-warning': '#FF9800',
+[2026-04-08T17:50:11.015Z] [1]   '--color-error': '#F44336'
+[2026-04-08T17:50:11.015Z] [1] }
+[2026-04-08T17:50:11.038Z] [1] λ  WARN  props.pointerEvents is deprecated. Use style.pointerEvents
+[2026-04-08T17:50:11.051Z] [1] Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+[2026-04-08T17:50:11.081Z] [1] Web Bundled 474ms node_modules/expo-router/entry.js (1 module)
+[2026-04-08T17:50:11.849Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-08T17:50:11.851Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-08T17:50:12.035Z] [1] λ Bundled 45ms node_modules/expo-router/node/render.js (1 module)
+[2026-04-08T17:50:12.202Z] [1] λ  LOG  { colorScheme: 'light', setColorScheme: [Function (anonymous)] } {
+[2026-04-08T17:50:12.203Z] [1]   '--color-primary': '#F80000',
+[2026-04-08T17:50:12.203Z] [1]   '--color-background': '#ffffff',
+[2026-04-08T17:50:12.203Z] [1]   '--color-surface': '#F5F5F5',
+[2026-04-08T17:50:12.203Z] [1]   '--color-foreground': '#1C1C1C',
+[2026-04-08T17:50:12.204Z] [1]   '--color-muted': '#666666',
+[2026-04-08T17:50:12.204Z] [1]   '--color-border': '#E0E0E0',
+[2026-04-08T17:50:12.204Z] [1]   '--color-success': '#4CAF50',
+[2026-04-08T17:50:12.205Z] [1]   '--color-warning': '#FF9800',
+[2026-04-08T17:50:12.205Z] [1]   '--color-error': '#F44336'
+[2026-04-08T17:50:12.205Z] [1] }
+[2026-04-08T17:50:12.226Z] [1] λ  WARN  props.pointerEvents is deprecated. Use style.pointerEvents
+[2026-04-08T17:50:12.239Z] [1] Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+[2026-04-08T17:50:12.256Z] [1] Web Bundled 403ms node_modules/expo-router/entry.js (1 module)
+[2026-04-08T17:50:12.520Z] [1] Web Bundled 54ms node_modules/expo-router/entry.js (1 module)
+[2026-04-08T17:50:13.543Z] [0] [Auth] Missing session cookie
+[2026-04-08T17:50:13.568Z] [1]  LOG  [web] Logs will appear in the browser console
+[2026-04-08T17:52:09.677Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-08T17:52:09.678Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-08T17:52:09.680Z] [1] Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+[2026-04-08T17:52:09.863Z] [1] λ Bundled 45ms node_modules/expo-router/node/render.js (1 module)
+[2026-04-08T17:52:10.490Z] [1] λ  LOG  { colorScheme: 'light', setColorScheme: [Function (anonymous)] } {
+[2026-04-08T17:52:10.491Z] [1]   '--color-primary': '#F80000',
+[2026-04-08T17:52:10.492Z] [1]   '--color-background': '#ffffff',
+[2026-04-08T17:52:10.492Z] [1]   '--color-surface': '#F5F5F5',
+[2026-04-08T17:52:10.492Z] [1]   '--color-foreground': '#1C1C1C',
+[2026-04-08T17:52:10.493Z] [1]   '--color-muted': '#666666',
+[2026-04-08T17:52:10.493Z] [1]   '--color-border': '#E0E0E0',
+[2026-04-08T17:52:10.493Z] [1]   '--color-success': '#4CAF50',
+[2026-04-08T17:52:10.493Z] [1]   '--color-warning': '#FF9800',
+[2026-04-08T17:52:10.494Z] [1]   '--color-error': '#F44336'
+[2026-04-08T17:52:10.494Z] [1] }
+[2026-04-08T17:52:10.513Z] [1] λ  WARN  props.pointerEvents is deprecated. Use style.pointerEvents
+[2026-04-08T17:52:10.532Z] [1] Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+[2026-04-08T17:52:10.544Z] [1] Web Bundled 864ms node_modules/expo-router/entry.js (1 module)
+[2026-04-08T17:52:11.012Z] [1] Web Bundled 54ms node_modules/expo-router/entry.js (1 module)
+[2026-04-08T17:52:11.727Z] [0] [Auth] Missing session cookie
+[2026-04-08T17:52:11.841Z] [1]  LOG  [web] Logs will appear in the browser console
+[2026-04-08T17:52:12.500Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-08T17:52:12.502Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-08T17:52:12.671Z] [1] λ Bundled 40ms node_modules/expo-router/node/render.js (1 module)
+[2026-04-08T17:52:12.832Z] [1] λ  LOG  { colorScheme: 'light', setColorScheme: [Function (anonymous)] } {
+[2026-04-08T17:52:12.833Z] [1]   '--color-primary': '#F80000',
+[2026-04-08T17:52:12.833Z] [1]   '--color-background': '#ffffff',
+[2026-04-08T17:52:12.833Z] [1]   '--color-surface': '#F5F5F5',
+[2026-04-08T17:52:12.834Z] [1]   '--color-foreground': '#1C1C1C',
+[2026-04-08T17:52:12.834Z] [1]   '--color-muted': '#666666',
+[2026-04-08T17:52:12.834Z] [1]   '--color-border': '#E0E0E0',
+[2026-04-08T17:52:12.834Z] [1]   '--color-success': '#4CAF50',
+[2026-04-08T17:52:12.835Z] [1]   '--color-warning': '#FF9800',
+[2026-04-08T17:52:12.835Z] [1]   '--color-error': '#F44336'
+[2026-04-08T17:52:12.835Z] [1] }
+[2026-04-08T17:52:12.856Z] [1] λ  WARN  props.pointerEvents is deprecated. Use style.pointerEvents
+[2026-04-08T17:52:12.868Z] [1] Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+[2026-04-08T17:52:12.885Z] [1] Web Bundled 382ms node_modules/expo-router/entry.js (1 module)
+[2026-04-08T17:52:13.547Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-08T17:52:13.548Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-08T17:52:13.718Z] [1] λ Bundled 36ms node_modules/expo-router/node/render.js (1 module)
+[2026-04-08T17:52:13.873Z] [1] λ  LOG  { colorScheme: 'light', setColorScheme: [Function (anonymous)] } {
+[2026-04-08T17:52:13.874Z] [1]   '--color-primary': '#F80000',
+[2026-04-08T17:52:13.874Z] [1]   '--color-background': '#ffffff',
+[2026-04-08T17:52:13.874Z] [1]   '--color-surface': '#F5F5F5',
+[2026-04-08T17:52:13.875Z] [1]   '--color-foreground': '#1C1C1C',
+[2026-04-08T17:52:13.875Z] [1]   '--color-muted': '#666666',
+[2026-04-08T17:52:13.875Z] [1]   '--color-border': '#E0E0E0',
+[2026-04-08T17:52:13.876Z] [1]   '--color-success': '#4CAF50',
+[2026-04-08T17:52:13.876Z] [1]   '--color-warning': '#FF9800',
+[2026-04-08T17:52:13.876Z] [1]   '--color-error': '#F44336'
+[2026-04-08T17:52:13.877Z] [1] }
+[2026-04-08T17:52:13.895Z] [1] λ  WARN  props.pointerEvents is deprecated. Use style.pointerEvents
+[2026-04-08T17:52:13.906Z] [1] Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+[2026-04-08T17:52:13.922Z] [1] Web Bundled 372ms node_modules/expo-router/entry.js (1 module)
+[2026-04-08T17:52:14.326Z] [1] Web Bundled 213ms node_modules/expo-router/entry.js (1 module)
+[2026-04-08T17:52:14.852Z] [0] [Auth] Missing session cookie
+[2026-04-08T17:52:15.034Z] [1]  LOG  [web] Logs will appear in the browser console
+[2026-04-08T17:54:40.507Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-08T17:54:40.509Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-08T17:54:40.511Z] [1] Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+[2026-04-08T17:54:40.711Z] [1] λ Bundled 51ms node_modules/expo-router/node/render.js (1 module)
+[2026-04-08T17:54:40.865Z] [1] λ  LOG  { colorScheme: 'light', setColorScheme: [Function (anonymous)] } {
+[2026-04-08T17:54:40.866Z] [1]   '--color-primary': '#F80000',
+[2026-04-08T17:54:40.867Z] [1]   '--color-background': '#ffffff',
+[2026-04-08T17:54:40.867Z] [1]   '--color-surface': '#F5F5F5',
+[2026-04-08T17:54:40.868Z] [1]   '--color-foreground': '#1C1C1C',
+[2026-04-08T17:54:40.868Z] [1]   '--color-muted': '#666666',
+[2026-04-08T17:54:40.869Z] [1]   '--color-border': '#E0E0E0',
+[2026-04-08T17:54:40.869Z] [1]   '--color-success': '#4CAF50',
+[2026-04-08T17:54:40.870Z] [1]   '--color-warning': '#FF9800',
+[2026-04-08T17:54:40.871Z] [1]   '--color-error': '#F44336'
+[2026-04-08T17:54:40.872Z] [1] }
+[2026-04-08T17:54:40.894Z] [1] λ  WARN  props.pointerEvents is deprecated. Use style.pointerEvents
+[2026-04-08T17:54:40.918Z] [1] Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+[2026-04-08T17:54:40.930Z] [1] Web Bundled 419ms node_modules/expo-router/entry.js (1 module)
+[2026-04-08T17:54:41.131Z] [1] Web Bundled 45ms node_modules/expo-router/entry.js (1 module)
+[2026-04-08T17:54:41.831Z] [0] [Auth] Missing session cookie
+[2026-04-08T17:54:42.012Z] [1]  LOG  [web] Logs will appear in the browser console
+[2026-04-08T17:54:42.600Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-08T17:54:42.601Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-08T17:54:42.768Z] [1] λ Bundled 33ms node_modules/expo-router/node/render.js (1 module)
+[2026-04-08T17:54:42.888Z] [1] λ  LOG  { colorScheme: 'light', setColorScheme: [Function (anonymous)] } {
+[2026-04-08T17:54:42.889Z] [1]   '--color-primary': '#F80000',
+[2026-04-08T17:54:42.889Z] [1]   '--color-background': '#ffffff',
+[2026-04-08T17:54:42.890Z] [1]   '--color-surface': '#F5F5F5',
+[2026-04-08T17:54:42.890Z] [1]   '--color-foreground': '#1C1C1C',
+[2026-04-08T17:54:42.890Z] [1]   '--color-muted': '#666666',
+[2026-04-08T17:54:42.890Z] [1]   '--color-border': '#E0E0E0',
+[2026-04-08T17:54:42.891Z] [1]   '--color-success': '#4CAF50',
+[2026-04-08T17:54:42.891Z] [1]   '--color-warning': '#FF9800',
+[2026-04-08T17:54:42.891Z] [1]   '--color-error': '#F44336'
+[2026-04-08T17:54:42.892Z] [1] }
+[2026-04-08T17:54:42.908Z] [1] λ  WARN  props.pointerEvents is deprecated. Use style.pointerEvents
+[2026-04-08T17:54:42.918Z] [1] Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+[2026-04-08T17:54:42.932Z] [1] Web Bundled 329ms node_modules/expo-router/entry.js (1 module)
+[2026-04-08T17:54:43.693Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-08T17:54:43.694Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-08T17:54:43.856Z] [1] λ Bundled 32ms node_modules/expo-router/node/render.js (1 module)
+[2026-04-08T17:54:44.001Z] [1] λ  LOG  { colorScheme: 'light', setColorScheme: [Function (anonymous)] } {
+[2026-04-08T17:54:44.002Z] [1]   '--color-primary': '#F80000',
+[2026-04-08T17:54:44.003Z] [1]   '--color-background': '#ffffff',
+[2026-04-08T17:54:44.003Z] [1]   '--color-surface': '#F5F5F5',
+[2026-04-08T17:54:44.003Z] [1]   '--color-foreground': '#1C1C1C',
+[2026-04-08T17:54:44.004Z] [1]   '--color-muted': '#666666',
+[2026-04-08T17:54:44.004Z] [1]   '--color-border': '#E0E0E0',
+[2026-04-08T17:54:44.004Z] [1]   '--color-success': '#4CAF50',
+[2026-04-08T17:54:44.005Z] [1]   '--color-warning': '#FF9800',
+[2026-04-08T17:54:44.005Z] [1]   '--color-error': '#F44336'
+[2026-04-08T17:54:44.005Z] [1] }
+[2026-04-08T17:54:44.021Z] [1] λ  WARN  props.pointerEvents is deprecated. Use style.pointerEvents
+[2026-04-08T17:54:44.031Z] [1] Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+[2026-04-08T17:54:44.045Z] [1] Web Bundled 350ms node_modules/expo-router/entry.js (1 module)
+[2026-04-08T17:54:44.297Z] [1] Web Bundled 60ms node_modules/expo-router/entry.js (1 module)
+[2026-04-08T17:54:45.135Z] [0] [Auth] Missing session cookie
+[2026-04-08T17:54:45.224Z] [1]  LOG  [web] Logs will appear in the browser console
+[2026-04-08T17:58:33.799Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-08T17:58:33.800Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-08T17:58:33.802Z] [1] Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+[2026-04-08T17:58:34.009Z] [1] λ Bundled 56ms node_modules/expo-router/node/render.js (1 module)
+[2026-04-08T17:58:34.204Z] [1] λ  LOG  { colorScheme: 'light', setColorScheme: [Function (anonymous)] } {
+[2026-04-08T17:58:34.204Z] [1]   '--color-primary': '#F80000',
+[2026-04-08T17:58:34.205Z] [1]   '--color-background': '#ffffff',
+[2026-04-08T17:58:34.205Z] [1]   '--color-surface': '#F5F5F5',
+[2026-04-08T17:58:34.205Z] [1]   '--color-foreground': '#1C1C1C',
+[2026-04-08T17:58:34.206Z] [1]   '--color-muted': '#666666',
+[2026-04-08T17:58:34.206Z] [1]   '--color-border': '#E0E0E0',
+[2026-04-08T17:58:34.206Z] [1]   '--color-success': '#4CAF50',
+[2026-04-08T17:58:34.207Z] [1]   '--color-warning': '#FF9800',
+[2026-04-08T17:58:34.207Z] [1]   '--color-error': '#F44336'
+[2026-04-08T17:58:34.208Z] [1] }
+[2026-04-08T17:58:34.235Z] [1] λ  WARN  props.pointerEvents is deprecated. Use style.pointerEvents
+[2026-04-08T17:58:34.273Z] [1] Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+[2026-04-08T17:58:34.285Z] [1] Web Bundled 483ms node_modules/expo-router/entry.js (1 module)
+[2026-04-08T17:58:34.487Z] [1] Web Bundled 47ms node_modules/expo-router/entry.js (1 module)
+[2026-04-08T17:58:35.698Z] [0] [Auth] Missing session cookie
+[2026-04-08T17:58:35.900Z] [1]  LOG  [web] Logs will appear in the browser console
+[2026-04-08T17:58:36.387Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-08T17:58:36.389Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-08T17:58:36.557Z] [1] λ Bundled 39ms node_modules/expo-router/node/render.js (1 module)
+[2026-04-08T17:58:36.713Z] [1] λ  LOG  { colorScheme: 'light', setColorScheme: [Function (anonymous)] } {
+[2026-04-08T17:58:36.714Z] [1]   '--color-primary': '#F80000',
+[2026-04-08T17:58:36.714Z] [1]   '--color-background': '#ffffff',
+[2026-04-08T17:58:36.715Z] [1]   '--color-surface': '#F5F5F5',
+[2026-04-08T17:58:36.715Z] [1]   '--color-foreground': '#1C1C1C',
+[2026-04-08T17:58:36.715Z] [1]   '--color-muted': '#666666',
+[2026-04-08T17:58:36.715Z] [1]   '--color-border': '#E0E0E0',
+[2026-04-08T17:58:36.716Z] [1]   '--color-success': '#4CAF50',
+[2026-04-08T17:58:36.716Z] [1]   '--color-warning': '#FF9800',
+[2026-04-08T17:58:36.716Z] [1]   '--color-error': '#F44336'
+[2026-04-08T17:58:36.717Z] [1] }
+[2026-04-08T17:58:36.735Z] [1] λ  WARN  props.pointerEvents is deprecated. Use style.pointerEvents
+[2026-04-08T17:58:36.746Z] [1] Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+[2026-04-08T17:58:36.762Z] [1] Web Bundled 371ms node_modules/expo-router/entry.js (1 module)
+[2026-04-08T17:58:37.471Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-08T17:58:37.472Z] [1] EXPO_USE_METRO_WORKSPACE_ROOT is enabled by default, use EXPO_NO_METRO_WORKSPACE_ROOT instead to disable.
+[2026-04-08T17:58:37.638Z] [1] λ Bundled 35ms node_modules/expo-router/node/render.js (1 module)
+[2026-04-08T17:58:37.781Z] [1] λ  LOG  { colorScheme: 'light', setColorScheme: [Function (anonymous)] } {
+[2026-04-08T17:58:37.781Z] [1]   '--color-primary': '#F80000',
+[2026-04-08T17:58:37.782Z] [1]   '--color-background': '#ffffff',
+[2026-04-08T17:58:37.782Z] [1]   '--color-surface': '#F5F5F5',
+[2026-04-08T17:58:37.782Z] [1]   '--color-foreground': '#1C1C1C',
+[2026-04-08T17:58:37.783Z] [1]   '--color-muted': '#666666',
+[2026-04-08T17:58:37.783Z] [1]   '--color-border': '#E0E0E0',
+[2026-04-08T17:58:37.783Z] [1]   '--color-success': '#4CAF50',
+[2026-04-08T17:58:37.784Z] [1]   '--color-warning': '#FF9800',
+[2026-04-08T17:58:37.784Z] [1]   '--color-error': '#F44336'
+[2026-04-08T17:58:37.784Z] [1] }
+[2026-04-08T17:58:37.804Z] [1] λ  WARN  props.pointerEvents is deprecated. Use style.pointerEvents
+[2026-04-08T17:58:37.815Z] [1] Web node_modules/expo-router/entry.js ░░░░░░░░░░░░░░░░  0.0% (0/1)
+[2026-04-08T17:58:37.824Z] [1] Web Bundled 351ms node_modules/expo-router/entry.js (1 module)
+[2026-04-08T17:58:38.036Z] [1] Web Bundled 54ms node_modules/expo-router/entry.js (1 module)
+[2026-04-08T17:58:39.710Z] [0] [Auth] Missing session cookie
+[2026-04-08T17:58:39.871Z] [1]  LOG  [web] Logs will appear in the browser console
